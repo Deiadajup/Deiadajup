@@ -1,7 +1,9 @@
 # Hola, soy Pau 👋
 
 🎓 Estudiante de **Grado Superior de ciberseguridad y redes** en **Barcelona**.
+
 🛠️ Me interesa la **infraestructura y la seguridad**: sistemas Linux y Windows Server, redes, contenedores y, cada vez más, **cloud, infraestructura como código y observabilidad**.
+
 🎯 Busco **prácticas en infraestructura, sistemas o cloud**.
 
 > 🇬🇧 *Network & cybersecurity student based in Barcelona. Hands-on with Linux, Windows Server, Active Directory and Docker, and building projects to learn cloud (AWS), Terraform, Kubernetes, CI/CD and monitoring. Looking for an infrastructure internship.*
