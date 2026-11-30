@@ -26,6 +26,13 @@ Los tres tienen **pipelines de GitHub Actions** que validan cada cambio automát
 |---|---|---|
 | 🐾 [**CanBages**](https://github.com/Deiadajup/CanBages) | Web de la residencia canina familiar, publicada en un subdominio propio con HTTPS mientras la web antigua sigue en su hosting | HTML · CSS · JavaScript · DNS · GitHub Pages |
 
+## 🔐 Ciberseguridad práctica
+
+Practico seguridad ofensiva y defensiva en plataformas de laboratorio:
+
+- 🟩 **Hack The Box:** [mi perfil](https://profile.hackthebox.com/profile/01a12152-9913-7001-812d-d232737db4e8)
+- 🔴 **TryHackMe:** [mi perfil](https://tryhackme.com/p/p.milia24516)
+
 ## 🧰 Tecnologías
 
 **Sistemas operativos**
@@ -49,8 +56,8 @@ Los tres tienen **pipelines de GitHub Actions** que validan cada cambio automát
 **Contenedores y ciberseguridad**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
+[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://profile.hackthebox.com/profile/01a12152-9913-7001-812d-d232737db4e8)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/p.milia24516)
 
 **Aprendiendo con mis proyectos**
 
